@@ -16,9 +16,9 @@
   <img src="./banner.gif" alt="banner">
 </p> -->
 
-<img align="center" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=600&height=50&lines=Software+Developer;Web+Developer;AI+%2F+ML+Enthusiast;Computer+Engineering+Student+%40+TU+IOE">
+<!-- <img align="center" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=600&height=50&lines=Software+Developer;Web+Developer;AI+%2F+ML+Enthusiast;Computer+Engineering+Student+%40+TU+IOE">
 
-<hr/>
+<hr/> -->
 
 <!-- <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Himal-Joshi.Himal-Joshi" /> -->
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Himal-Joshi.Himal-Joshi&right_color=yellow" />
