@@ -12,9 +12,9 @@
 
 <hr/>
 
-<p align="center">
+<!-- <p align="center">
   <img src="./banner.gif" alt="banner">
-</p>
+</p> -->
 
 <hr/>
 
